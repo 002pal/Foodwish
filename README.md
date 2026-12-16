@@ -27,3 +27,6 @@ Edit `data/ingredients.js`. Add another object to `window.FOODWISE_INGREDIENTS` 
 - Add your own logo, favicon, privacy policy, terms, author/reviewer information and source references.
 - Bootstrap, Bootstrap Icons and Google Fonts load from CDNs, so an internet connection is required for those assets.
 - Images are loaded from Unsplash URLs; replace them with properly licensed images you choose for production.
+
+## LIVE WEBSITE VIEW
+https://002pal.github.io/Foodwish/
