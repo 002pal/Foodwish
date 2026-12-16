@@ -28,5 +28,5 @@ Edit `data/ingredients.js`. Add another object to `window.FOODWISE_INGREDIENTS` 
 - Bootstrap, Bootstrap Icons and Google Fonts load from CDNs, so an internet connection is required for those assets.
 - Images are loaded from Unsplash URLs; replace them with properly licensed images you choose for production.
 
-## LIVE WEBSITE VIEW
-https://002pal.github.io/Foodwish/
+## LIVE WEBSITE LINK
+Site is live at (https://002pal.github.io/Foodwish/)
