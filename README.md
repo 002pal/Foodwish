@@ -35,11 +35,11 @@ Please be advised that the website name **[FoodWish]** and the domain name **`[f
 ## Contact
 
 For official inquiries regarding this domain or project name, please contact:
-* **Owner:** [Animesh Pal]
+* **Owner:** [Animesh Pal] [Kpyrotic]
 * **Email:** [invalid7770@gmail.com]
 
 ---
-*© 2026 [Animesh Pal]. All Rights Reserved.*
+*© 2026 [Kpyrotic]. All Rights Reserved.*
 
 ## LIVE WEBSITE LINK
-Site is live at https://002pal.github.io/Foodwish/
+Site is live at https://kpyrotic.github.io/Foodwish/
